@@ -258,6 +258,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 225 | **TheToolsVerse** | An AI tools directory where pricing and free-plan limits are checked on each vendor's own page and dated. | 40 | [Submit Here](https://thetoolsverse.com/submit-tool?utm_source=launchdb.vercel.app&via=launchdb) |
 | 226 | **Launchtory** | An AI-focused launch directory and startup showcase for indie makers and startup teams. | 66 | [Submit Here](https://launchtory.com/projects/new?utm_source=launchdb.vercel.app&via=launchdb) |
 | 227 | **Makerora** | A community-driven launchpad for indie SaaS founders to submit products, build in public, and get discovered by early adopters. | 23 | [Submit Here](https://themakerora.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| - | **TopMac** | A hand-curated directory of macOS apps where Mac app makers can submit their app for free. | - | [Submit Here](https://topmac.app/submit) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
