@@ -1833,5 +1833,13 @@
     "domain_rating": 85,
     "submission_link": "https://www.trustradius.com/resources/claim-your-profile",
     "dr_last_updated": "2026-12-02"
+  },
+  {
+    "id": 233,
+    "name": "Trendshift",
+    "description": "A discovery platform and ranking directory for live trending GitHub repositories and open-source projects.",
+    "domain_rating": 67,
+    "submission_link": "https://trendshift.io/",
+    "dr_last_updated": "2026-12-02"
   }
 ]
