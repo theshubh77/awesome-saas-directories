@@ -259,6 +259,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 226 | **Launchtory** | An AI-focused launch directory and startup showcase for indie makers and startup teams. | 66 | [Submit Here](https://launchtory.com/projects/new?utm_source=launchdb.vercel.app&via=launchdb) |
 | 227 | **Makerora** | A community-driven launchpad for indie SaaS founders to submit products, build in public, and get discovered by early adopters. | 23 | [Submit Here](https://themakerora.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 228 | **SEO Directory** | A reviewed software directory with a free listing (badge required) and Monday, Wednesday and Friday launch cohorts. | 0 | [Submit Here](https://seodirectory.io/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 229 | **AIWebsiteDirectory** | A curated AI tools directory featuring originality scoring, an MCP server, and free badge-verified listings. | 28 | [Submit Here](https://aiwebsitedirectory.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 

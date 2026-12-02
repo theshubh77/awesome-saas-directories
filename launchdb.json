@@ -1803,5 +1803,13 @@
     "domain_rating": 0,
     "submission_link": "https://seodirectory.io/submit",
     "dr_last_updated": "2026-12-02"
+  },
+  {
+    "id": 229,
+    "name": "AIWebsiteDirectory",
+    "description": "A curated AI tools directory featuring originality scoring, an MCP server, and free badge-verified listings.",
+    "domain_rating": 28,
+    "submission_link": "https://aiwebsitedirectory.com/submit",
+    "dr_last_updated": "2026-12-02"
   }
 ]
