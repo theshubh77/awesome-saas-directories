@@ -260,6 +260,9 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 227 | **Makerora** | A community-driven launchpad for indie SaaS founders to submit products, build in public, and get discovered by early adopters. | 23 | [Submit Here](https://themakerora.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 228 | **SEO Directory** | A reviewed software directory with a free listing (badge required) and Monday, Wednesday and Friday launch cohorts. | 0 | [Submit Here](https://seodirectory.io/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 229 | **AIWebsiteDirectory** | A curated AI tools directory featuring originality scoring, an MCP server, and free badge-verified listings. | 28 | [Submit Here](https://aiwebsitedirectory.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 230 | **r/SaaS** | A Reddit community for SaaS founders and business owners to discuss growth, share insights, and showcase products. | - | [Submit Here](https://www.reddit.com/r/SaaS/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 231 | **r/WindowsApps** | A Reddit community for discussing and sharing Windows applications, software tools, and Microsoft Store releases. | - | [Submit Here](https://www.reddit.com/r/WindowsApps/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 232 | **TrustRadius** | A B2B software review and comparison directory where vendors can list products and collect verified user reviews. | 85 | [Submit Here](https://www.trustradius.com/resources/claim-your-profile?utm_source=launchdb.vercel.app&via=launchdb) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 

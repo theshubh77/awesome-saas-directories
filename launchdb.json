@@ -1811,5 +1811,27 @@
     "domain_rating": 28,
     "submission_link": "https://aiwebsitedirectory.com/submit",
     "dr_last_updated": "2026-12-02"
+  },
+  {
+    "id": 230,
+    "name": "r/SaaS",
+    "description": "A Reddit community for SaaS founders and business owners to discuss growth, share insights, and showcase products.",
+    "domain_rating": null,
+    "submission_link": "https://www.reddit.com/r/SaaS/submit/"
+  },
+  {
+    "id": 231,
+    "name": "r/WindowsApps",
+    "description": "A Reddit community for discussing and sharing Windows applications, software tools, and Microsoft Store releases.",
+    "domain_rating": null,
+    "submission_link": "https://www.reddit.com/r/WindowsApps/submit/"
+  },
+  {
+    "id": 232,
+    "name": "TrustRadius",
+    "description": "A B2B software review and comparison directory where vendors can list products and collect verified user reviews.",
+    "domain_rating": 85,
+    "submission_link": "https://www.trustradius.com/resources/claim-your-profile",
+    "dr_last_updated": "2026-12-02"
   }
 ]
