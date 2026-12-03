@@ -264,6 +264,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 231 | **r/WindowsApps** | A Reddit community for discussing and sharing Windows applications, software tools, and Microsoft Store releases. | - | [Submit Here](https://www.reddit.com/r/WindowsApps/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 232 | **TrustRadius** | A B2B software review and comparison directory where vendors can list products and collect verified user reviews. | 85 | [Submit Here](https://www.trustradius.com/resources/claim-your-profile?utm_source=launchdb.vercel.app&via=launchdb) |
 | 233 | **Trendshift** | A discovery platform and ranking directory for live trending GitHub repositories and open-source projects. | 67 | [Submit Here](https://trendshift.io/?utm_source=launchdb.vercel.app&via=launchdb) |
+| - | **Findstack** | A B2B software directory with user reviews, pricing pages and side-by-side comparisons; free submissions accepted. | - | [Submit Here](https://www.findstack.com/products/add/new) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
