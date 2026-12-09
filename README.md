@@ -264,7 +264,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 231 | **r/WindowsApps** | A Reddit community for discussing and sharing Windows applications, software tools, and Microsoft Store releases. | - | [Submit Here](https://www.reddit.com/r/WindowsApps/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 232 | **TrustRadius** | A B2B software review and comparison directory where vendors can list products and collect verified user reviews. | 85 | [Submit Here](https://www.trustradius.com/resources/claim-your-profile?utm_source=launchdb.vercel.app&via=launchdb) |
 | 233 | **Trendshift** | A discovery platform and ranking directory for live trending GitHub repositories and open-source projects. | 67 | [Submit Here](https://trendshift.io/?utm_source=launchdb.vercel.app&via=launchdb) |
-| - | **Taskade App Factory** | A public showcase where makers publish Taskade Genesis apps for discovery, live previews, and App Kit clones. New subscribers: code CYBER is 30% off the first yearly invoice through Dec 31, 2026 (taskade.com/pricing). | - | [Submit Here](https://www.taskade.com/create?utm_source=launchdb.vercel.app&via=launchdb) |
+| - | **Taskade App Factory** | A public showcase where makers publish Taskade Genesis apps for discovery, live previews, and App Kit clones. | - | [Submit Here](https://www.taskade.com/create?utm_source=launchdb.vercel.app&via=launchdb) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
