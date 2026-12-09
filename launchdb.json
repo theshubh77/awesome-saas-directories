@@ -1608,41 +1608,41 @@
     "id": 204,
     "name": "Launchef",
     "description": "A product launch platform featuring community upvotes, maker reviews, and discovery awards for new products.",
-    "domain_rating": 5,
+    "domain_rating": 21,
     "submission_link": "https://launchef.com/submit",
-    "dr_last_updated": "2026-11-09"
+    "dr_last_updated": "2026-12-09"
   },
   {
     "id": 205,
     "name": "Launchyourgem",
     "description": "A launch and discovery platform where founders showcase products to receive community upvotes and traffic.",
-    "domain_rating": 13,
+    "domain_rating": 24,
     "submission_link": "https://launchyourgem.com/new-launch",
-    "dr_last_updated": "2026-11-09"
+    "dr_last_updated": "2026-12-09"
   },
   {
     "id": 206,
     "name": "MakerHunt",
     "description": "A daily product launch platform where indie makers submit and showcase new projects to gain early visibility.",
-    "domain_rating": 31,
+    "domain_rating": 33,
     "submission_link": "https://www.makerhunt.space/projects/submit",
-    "dr_last_updated": "2026-11-09"
+    "dr_last_updated": "2026-12-09"
   },
   {
     "id": 207,
     "name": "MozoList",
     "description": "A directory for SaaS and developer tools offering structured product pages, AI and search engine discoverability, and dofollow backlinks.",
-    "domain_rating": 30,
+    "domain_rating": 41,
     "submission_link": "https://mozolist.com/submit",
-    "dr_last_updated": "2026-11-09"
+    "dr_last_updated": "2026-12-09"
   },
   {
     "id": 208,
     "name": "LarkLaunch",
     "description": "A weekly product launch platform where founders launch SaaS and AI tools to earn community upvotes and dofollow backlinks.",
-    "domain_rating": 22,
+    "domain_rating": 37,
     "submission_link": "https://larklaunch.com/submit",
-    "dr_last_updated": "2026-11-09"
+    "dr_last_updated": "2026-12-09"
   },
   {
     "id": 209,
