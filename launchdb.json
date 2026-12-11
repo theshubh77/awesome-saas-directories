@@ -444,7 +444,7 @@
     "description": "An AI tools directory and launch platform to discover trending SaaS and developer tools.",
     "domain_rating": 70,
     "submission_link": "https://www.nxgntools.com/launches/new",
-    "dr_last_updated": "2026-11-11"
+    "dr_last_updated": "2026-12-11"
   },
   {
     "id": 58,
@@ -1155,9 +1155,9 @@
     "id": 147,
     "name": "Revispy Launchpad",
     "description": "A product launch and project showcase platform for builders to share side projects, collect feedback, and connect with the tech community.",
-    "domain_rating": 30,
+    "domain_rating": 28,
     "submission_link": "https://www.revispy.com/launchpad",
-    "dr_last_updated": "2026-11-11"
+    "dr_last_updated": "2026-12-11"
   },
   {
     "id": 148,
@@ -1656,17 +1656,17 @@
     "id": 210,
     "name": "BetaNeon",
     "description": "A product discovery directory for new apps, tools, and startups, covering launched products and public betas.",
-    "domain_rating": 11,
+    "domain_rating": 18,
     "submission_link": "https://betaneon.com/submit",
-    "dr_last_updated": "2026-11-11"
+    "dr_last_updated": "2026-12-11"
   },
   {
     "id": 211,
     "name": "launched.tools",
     "description": "A human-reviewed AI tool directory where products are evaluated, scored, and cataloged.",
-    "domain_rating": 52,
+    "domain_rating": 63,
     "submission_link": "https://launched.tools/submit",
-    "dr_last_updated": "2026-11-11"
+    "dr_last_updated": "2026-12-11"
   },
   {
     "id": 212,
