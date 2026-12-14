@@ -1849,5 +1849,12 @@
     "domain_rating": 77,
     "submission_link": "https://www.findstack.com/products/add/new",
     "dr_last_updated": "2026-12-14"
+  },
+  {
+    "id": 235,
+    "name": "gh/awesome-ai-startups",
+    "description": "A curated GitHub list of indie-built AI startups where founders add their products by pull request.",
+    "domain_rating": 97,
+    "submission_link": "https://github.com/nowork-studio/awesome-ai-startups/blob/main/contributing.md"
   }
 ]

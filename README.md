@@ -265,6 +265,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 232 | **TrustRadius** | A B2B software review and comparison directory where vendors can list products and collect verified user reviews. | 85 | [Submit Here](https://www.trustradius.com/resources/claim-your-profile?utm_source=launchdb.vercel.app&via=launchdb) |
 | 233 | **Trendshift** | A discovery platform and ranking directory for live trending GitHub repositories and open-source projects. | 67 | [Submit Here](https://trendshift.io/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 234 | **Findstack** | A B2B software directory with user reviews, pricing pages, and side-by-side comparisons accepting free submissions. | 77 | [Submit Here](https://www.findstack.com/products/add/new?utm_source=launchdb.vercel.app&via=launchdb) |
+| 235 | **gh/awesome-ai-startups** | A curated GitHub list of indie-built AI startups where founders add their products by pull request. | - | [Submit Here](https://github.com/nowork-studio/awesome-ai-startups/blob/main/contributing.md?utm_source=launchdb.vercel.app&via=launchdb) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
