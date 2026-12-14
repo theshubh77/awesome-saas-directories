@@ -268,6 +268,14 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 235 | **gh/awesome-ai-startups** | A curated GitHub list of indie-built AI startups where founders add their products by pull request. | - | [Submit Here](https://github.com/nowork-studio/awesome-ai-startups/blob/main/contributing.md?utm_source=launchdb.vercel.app&via=launchdb) |
 | 236 | **LaunchMori** | A free launch directory where indie makers list startups and SaaS products for votes, feedback, and discovery. | 5 | [Submit Here](https://launchmori.com/account/new?utm_source=launchdb.vercel.app&via=launchdb) |
 | 237 | **Noetio AI Marketing Tools** | A curated directory of AI marketing tools with vendor-sourced pricing and free listings for makers. | 12 | [Submit Here](https://noetio.com/ai-marketing-tools/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 238 | **SaaSquirrel** | A hand-reviewed weekly launch directory for independent software products. | 31 | [Submit Here](https://www.saasquirrel.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 239 | **UNIKT** | A French startup and SaaS directory offering editorial review and free basic profiles for founders connected to France. | 29 | [Submit Here](https://unikt.fr/soumettre?utm_source=launchdb.vercel.app&via=launchdb) |
+| 240 | **PostYourStartup** | A startup directory and community featuring weekly product battles, founder matching, idea boards, and testimonial collection tools. | 61 | [Submit Here](https://postyourstartup.com/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 241 | **IndieVoice** | A startup directory for independent makers featuring founder interviews and peer-reviewed free listings. | 47 | [Submit Here](https://indievoice.app/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 242 | **MakeItLast** | A software catalog and directory listing tools with public pages, markdown formats, and AI search access. | 55 | [Submit Here](https://www.makeitla.st/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 243 | **CodeHype** | A startup directory and community platform for discovering and launching AI tools and software products. | 75 | [Submit Here](https://www.codehype.ai/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 244 | **ProductsFarm** | A startup launchpad and directory where founders submit new products for community upvotes and weekly rankings. | 43 | [Submit Here](https://productsfarm.com/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 245 | **AINave** | A launch board and directory for AI products featuring free listings, weekly upvotes, AI news, and events. | 32 | [Submit Here](https://ainave.com/submit/products?utm_source=launchdb.vercel.app&via=launchdb) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 

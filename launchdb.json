@@ -1872,5 +1872,69 @@
     "domain_rating": 12,
     "submission_link": "https://noetio.com/ai-marketing-tools/submit",
     "dr_last_updated": "2026-12-14"
+  },
+  {
+    "id": 238,
+    "name": "SaaSquirrel",
+    "description": "A hand-reviewed weekly launch directory for independent software products.",
+    "domain_rating": 31,
+    "submission_link": "https://www.saasquirrel.com/submit",
+    "dr_last_updated": "2026-12-14"
+  },
+  {
+    "id": 239,
+    "name": "UNIKT",
+    "description": "A French startup and SaaS directory offering editorial review and free basic profiles for founders connected to France.",
+    "domain_rating": 29,
+    "submission_link": "https://unikt.fr/soumettre",
+    "dr_last_updated": "2026-12-14"
+  },
+  {
+    "id": 240,
+    "name": "PostYourStartup",
+    "description": "A startup directory and community featuring weekly product battles, founder matching, idea boards, and testimonial collection tools.",
+    "domain_rating": 61,
+    "submission_link": "https://postyourstartup.com/",
+    "dr_last_updated": "2026-12-14"
+  },
+  {
+    "id": 241,
+    "name": "IndieVoice",
+    "description": "A startup directory for independent makers featuring founder interviews and peer-reviewed free listings.",
+    "domain_rating": 47,
+    "submission_link": "https://indievoice.app/submit",
+    "dr_last_updated": "2026-12-14"
+  },
+  {
+    "id": 242,
+    "name": "MakeItLast",
+    "description": "A software catalog and directory listing tools with public pages, markdown formats, and AI search access.",
+    "domain_rating": 55,
+    "submission_link": "https://www.makeitla.st/submit",
+    "dr_last_updated": "2026-12-14"
+  },
+  {
+    "id": 243,
+    "name": "CodeHype",
+    "description": "A startup directory and community platform for discovering and launching AI tools and software products.",
+    "domain_rating": 75,
+    "submission_link": "https://www.codehype.ai/",
+    "dr_last_updated": "2026-12-14"
+  },
+  {
+    "id": 244,
+    "name": "ProductsFarm",
+    "description": "A startup launchpad and directory where founders submit new products for community upvotes and weekly rankings.",
+    "domain_rating": 43,
+    "submission_link": "https://productsfarm.com/",
+    "dr_last_updated": "2026-12-14"
+  },
+  {
+    "id": 245,
+    "name": "AINave",
+    "description": "A launch board and directory for AI products featuring free listings, weekly upvotes, AI news, and events.",
+    "domain_rating": 32,
+    "submission_link": "https://ainave.com/submit/products",
+    "dr_last_updated": "2026-12-14"
   }
 ]
