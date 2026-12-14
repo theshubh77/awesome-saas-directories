@@ -1864,5 +1864,13 @@
     "domain_rating": 5,
     "submission_link": "https://launchmori.com/account/new",
     "dr_last_updated": "2026-12-14"
+  },
+  {
+    "id": 237,
+    "name": "Noetio AI Marketing Tools",
+    "description": "A curated directory of AI marketing tools with vendor-sourced pricing and free listings for makers.",
+    "domain_rating": 12,
+    "submission_link": "https://noetio.com/ai-marketing-tools/submit",
+    "dr_last_updated": "2026-12-14"
   }
 ]
