@@ -1854,7 +1854,15 @@
     "id": 235,
     "name": "gh/awesome-ai-startups",
     "description": "A curated GitHub list of indie-built AI startups where founders add their products by pull request.",
-    "domain_rating": 97,
+    "domain_rating": null,
     "submission_link": "https://github.com/nowork-studio/awesome-ai-startups/blob/main/contributing.md"
+  },
+  {
+    "id": 236,
+    "name": "LaunchMori",
+    "description": "A free launch directory where indie makers list startups and SaaS products for votes, feedback, and discovery.",
+    "domain_rating": 5,
+    "submission_link": "https://launchmori.com/account/new",
+    "dr_last_updated": "2026-12-14"
   }
 ]
