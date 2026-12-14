@@ -1841,5 +1841,13 @@
     "domain_rating": 67,
     "submission_link": "https://trendshift.io/",
     "dr_last_updated": "2026-12-02"
+  },
+  {
+    "id": 234,
+    "name": "Findstack",
+    "description": "A B2B software directory with user reviews, pricing pages, and side-by-side comparisons accepting free submissions.",
+    "domain_rating": 77,
+    "submission_link": "https://www.findstack.com/products/add/new",
+    "dr_last_updated": "2026-12-14"
   }
 ]
