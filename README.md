@@ -278,6 +278,9 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 245 | **AINave** | A launch board and directory for AI products featuring free listings, weekly upvotes, AI news, and events. | 32 | [Submit Here](https://ainave.com/submit/products?utm_source=launchdb.vercel.app&via=launchdb) |
 | 246 | **Oribisoft** | A curated launch platform and directory where makers submit SaaS products, AI tools, and startups to compete on a weekly leaderboard. | 23 | [Submit Here](https://www.oribisoft.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 247 | **LibHunt** | A developer-focused directory tracking open-source projects, SaaS tools, and software alternatives. | 67 | [Submit Here](https://www.libhunt.com/repo/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 248 | **r/InternetIsBeautiful** | A high-traffic Reddit community showcasing unique, useful, and free web tools and side projects. | - | [Submit Here](https://www.reddit.com/r/InternetIsBeautiful/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 249 | **r/IndieBiz** | A Reddit community for independent business owners and solo founders promoting small products and services. | - | [Submit Here](https://www.reddit.com/r/indiebiz/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 250 | **r/buildinpublic** | A Reddit community for indie founders sharing progress updates, metrics, and product launches. | - | [Submit Here](https://www.reddit.com/r/buildinpublic/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 

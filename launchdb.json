@@ -1952,5 +1952,26 @@
     "domain_rating": 67,
     "submission_link": "https://www.libhunt.com/repo/submit",
     "dr_last_updated": "2026-12-16"
+  },
+  {
+    "id": 248,
+    "name": "r/InternetIsBeautiful",
+    "description": "A high-traffic Reddit community showcasing unique, useful, and free web tools and side projects.",
+    "domain_rating": null,
+    "submission_link": "https://www.reddit.com/r/InternetIsBeautiful/submit/"
+  },
+  {
+    "id": 249,
+    "name": "r/IndieBiz",
+    "description": "A Reddit community for independent business owners and solo founders promoting small products and services.",
+    "domain_rating": null,
+    "submission_link": "https://www.reddit.com/r/indiebiz/submit/"
+  },
+  {
+    "id": 250,
+    "name": "r/buildinpublic",
+    "description": "A Reddit community for indie founders sharing progress updates, metrics, and product launches.",
+    "domain_rating": null,
+    "submission_link": "https://www.reddit.com/r/buildinpublic/submit/"
   }
 ]
