@@ -281,6 +281,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 248 | **r/InternetIsBeautiful** | A high-traffic Reddit community showcasing unique, useful, and free web tools and side projects. | - | [Submit Here](https://www.reddit.com/r/InternetIsBeautiful/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 249 | **r/IndieBiz** | A Reddit community for independent business owners and solo founders promoting small products and services. | - | [Submit Here](https://www.reddit.com/r/indiebiz/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 250 | **r/buildinpublic** | A Reddit community for indie founders sharing progress updates, metrics, and product launches. | - | [Submit Here](https://www.reddit.com/r/buildinpublic/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 251 | **x/Tech Founders** | An X community hub for developers, founders, and tech enthusiasts to connect and share startups. | - | [Submit Here](https://x.com/i/communities/1824090181827457380?utm_source=launchdb.vercel.app&via=launchdb) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 

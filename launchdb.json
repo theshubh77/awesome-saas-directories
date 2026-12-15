@@ -1973,5 +1973,12 @@
     "description": "A Reddit community for indie founders sharing progress updates, metrics, and product launches.",
     "domain_rating": null,
     "submission_link": "https://www.reddit.com/r/buildinpublic/submit/"
+  },
+  {
+    "id": 251,
+    "name": "x/Tech Founders",
+    "description": "An X community hub for developers, founders, and tech enthusiasts to connect and share startups.",
+    "domain_rating": null,
+    "submission_link": "https://x.com/i/communities/1824090181827457380"
   }
 ]
