@@ -277,7 +277,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 244 | **ProductsFarm** | A startup launchpad and directory where founders submit new products for community upvotes and weekly rankings. | 43 | [Submit Here](https://productsfarm.com/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 245 | **AINave** | A launch board and directory for AI products featuring free listings, weekly upvotes, AI news, and events. | 32 | [Submit Here](https://ainave.com/submit/products?utm_source=launchdb.vercel.app&via=launchdb) |
 | 246 | **Oribisoft** | A curated launch platform and directory where makers submit SaaS products, AI tools, and startups to compete on a weekly leaderboard. | 23 | [Submit Here](https://www.oribisoft.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| - | **Oribisoft** | A curated launch platform and directory where makers submit SaaS products, AI tools, and startups to compete on a weekly leaderboard. | 23 | [Submit Here](https://www.oribisoft.com/submit) |
+| 247 | **Oribisoft** | A curated launch platform and directory where makers submit SaaS products, AI tools, and startups to compete on a weekly leaderboard. | 23 | [Submit Here](https://www.oribisoft.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
