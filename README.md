@@ -211,8 +211,8 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 178 | **Postmake** | A curated directory of tools and resources for startups, founders, and developers. | 64 | [Submit Here](https://postmake.io/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 179 | **ShipGrowth** | A curated directory to discover and submit AI products and tools to boost visibility. | 51 | [Submit Here](https://shipgrowth.dev/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 180 | **CodeTrendy** | A selective startup and product discovery directory where founders submit SaaS tools and startups for review. | 65 | [Submit Here](https://codetrendy.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 181 | **SuperLaunch List** | A curated directory to discover and launch AI tools, SaaS products, and online resources. | 40 | [Submit Here](https://superlaunchlist.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
-| 182 | **AI Just Better** | A curated directory and comparison platform to discover, compare, and submit AI tools. | 56 | [Submit Here](https://aijustbetter.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 181 | **SuperLaunch List** | A curated directory to discover and launch AI tools, SaaS products, and online resources. | 47 | [Submit Here](https://superlaunchlist.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 182 | **AI Just Better** | A curated directory and comparison platform to discover, compare, and submit AI tools. | 58 | [Submit Here](https://aijustbetter.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 183 | **r/PromoteMyApp** | A Reddit community for developers, creators, and founders to showcase products, get feedback, and promote apps and SaaS. | - | [Submit Here](https://www.reddit.com/r/promoteMyApp/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 184 | **Thank John** | A curated AI tools directory offering permanent listings and dofollow backlinks for AI products. | 36 | [Submit Here](https://thankjohn.com/get-started?utm_source=launchdb.vercel.app&via=launchdb) |
 | 185 | **Public Prompts** | An independent AI tools directory to browse, filter, and submit verified AI products by pricing and use case. | 44 | [Submit Here](https://www.publicprompts.art/submit?utm_source=launchdb.vercel.app&via=launchdb) |
@@ -276,6 +276,8 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 243 | **CodeHype** | A startup directory and community platform for discovering and launching AI tools and software products. | 75 | [Submit Here](https://www.codehype.ai/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 244 | **ProductsFarm** | A startup launchpad and directory where founders submit new products for community upvotes and weekly rankings. | 43 | [Submit Here](https://productsfarm.com/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 245 | **AINave** | A launch board and directory for AI products featuring free listings, weekly upvotes, AI news, and events. | 32 | [Submit Here](https://ainave.com/submit/products?utm_source=launchdb.vercel.app&via=launchdb) |
+| 246 | **Oribisoft** | A curated launch platform and directory where makers submit SaaS products, AI tools, and startups to compete on a weekly leaderboard. | 23 | [Submit Here](https://www.oribisoft.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| - | **Oribisoft** | A curated launch platform and directory where makers submit SaaS products, AI tools, and startups to compete on a weekly leaderboard. | 23 | [Submit Here](https://www.oribisoft.com/submit) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
