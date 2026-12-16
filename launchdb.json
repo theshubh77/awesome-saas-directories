@@ -1458,23 +1458,23 @@
     "description": "An independent AI tools directory to browse, filter, and submit verified AI products by pricing and use case.",
     "domain_rating": 44,
     "submission_link": "https://www.publicprompts.art/submit",
-    "dr_last_updated": "2026-11-17"
+    "dr_last_updated": "2026-12-17"
   },
   {
     "id": 186,
     "name": "MEDIAPRONET",
     "description": "A launch directory where builders list newly launched startups, tools, and online products, each with a public profile page.",
-    "domain_rating": 44,
+    "domain_rating": 43,
     "submission_link": "https://mediapronet.com/submit",
-    "dr_last_updated": "2026-11-17"
+    "dr_last_updated": "2026-12-17"
   },
   {
     "id": 187,
     "name": "LaunchOnIt",
     "description": "A weekly product launch platform for startups, indie makers, and SaaS to launch products, earn community upvotes, and gain search visibility.",
-    "domain_rating": 46,
+    "domain_rating": 45,
     "submission_link": "https://launchon.it/submit",
-    "dr_last_updated": "2026-11-17"
+    "dr_last_updated": "2026-12-17"
   },
   {
     "id": 188,
@@ -1696,49 +1696,49 @@
     "id": 215,
     "name": "Awesome Indie",
     "description": "A daily launchpad where indie makers, small teams, and solo founders launch products ranked by the community, with weekly, monthly, and yearly leaderboards.",
-    "domain_rating": 41,
+    "domain_rating": 44,
     "submission_link": "https://awesomeindie.com/submit",
-    "dr_last_updated": "2026-11-17"
+    "dr_last_updated": "2026-12-17"
   },
   {
     "id": 216,
     "name": "Another Directory",
     "description": "A directory of new software tools featuring dedicated product pages and categorized discovery.",
-    "domain_rating": 28,
+    "domain_rating": 50,
     "submission_link": "https://another.directory/submit",
-    "dr_last_updated": "2026-11-17"
+    "dr_last_updated": "2026-12-17"
   },
   {
     "id": 217,
     "name": "TheSaaSDir",
     "description": "A directory of SaaS and AI products featuring categorized listings and discovery spotlights.",
-    "domain_rating": 71,
+    "domain_rating": 73,
     "submission_link": "https://thesaasdir.com/submit/",
-    "dr_last_updated": "2026-11-17"
+    "dr_last_updated": "2026-12-17"
   },
   {
     "id": 218,
     "name": "TheAIToolsDir",
     "description": "A directory of artificial intelligence tools organized by use case and industry category.",
-    "domain_rating": 58,
+    "domain_rating": 64,
     "submission_link": "https://theaitoolsdir.com/submit/",
-    "dr_last_updated": "2026-11-17"
+    "dr_last_updated": "2026-12-17"
   },
   {
     "id": 219,
     "name": "TheDevToolsDir",
     "description": "A directory of developer tools, utilities, and APIs organized by technical category.",
-    "domain_rating": 51,
+    "domain_rating": 56,
     "submission_link": "https://thedevtoolsdir.com/submit/",
-    "dr_last_updated": "2026-11-17"
+    "dr_last_updated": "2026-12-17"
   },
   {
     "id": 220,
     "name": "IndieLineup",
     "description": "A directory of indie products, side projects, and micro-SaaS solutions built by solo makers.",
-    "domain_rating": 58,
+    "domain_rating": 65,
     "submission_link": "https://indielineup.com/submit/",
-    "dr_last_updated": "2026-11-17"
+    "dr_last_updated": "2026-12-17"
   },
   {
     "id": 221,
@@ -1988,5 +1988,117 @@
     "domain_rating": 0,
     "submission_link": "https://peakstartups.com/launch",
     "dr_last_updated": "2026-12-16"
+  },
+  {
+    "id": 253,
+    "name": "ShipNLaunch",
+    "description": "A product launch platform for SaaS tools and startups offering weekly discovery cycles and permanent product pages.",
+    "domain_rating": 47,
+    "submission_link": "https://www.shipnlaunch.com/submit",
+    "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 254,
+    "name": "ProductsBoost",
+    "description": "A startup and AI launch platform where makers submit products to earn weekly community upvotes and backlinks.",
+    "domain_rating": 35,
+    "submission_link": "https://productsboost.com/submit",
+    "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 255,
+    "name": "Buildrship",
+    "description": "A curated weekly launchpad where independent makers submit products for manual review, community upvotes, and feedback.",
+    "domain_rating": 45,
+    "submission_link": "https://buildrship.xyz/",
+    "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 256,
+    "name": "Stackboo",
+    "description": "A community-voted launch platform where SaaS founders submit products to gain organic visibility and early users.",
+    "domain_rating": 29,
+    "submission_link": "https://stackboo.com/submit",
+    "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 257,
+    "name": "CapyLaunch",
+    "description": "A curated directory and launchpad where indie makers submit SaaS and AI products for free reviews and permanent pages.",
+    "domain_rating": 39,
+    "submission_link": "https://capylaunch.com/submit",
+    "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 258,
+    "name": "LaunchIt",
+    "description": "A startup launch directory offering homepage launch visibility and permanent product pages for SaaS and software makers.",
+    "domain_rating": 72,
+    "submission_link": "https://launchit.fast/submit",
+    "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 259,
+    "name": "DivvLaunches",
+    "description": "A daily product launch directory where solo founders and small teams schedule SaaS and AI launches for permanent pages.",
+    "domain_rating": 41,
+    "submission_link": "https://www.divvlaunches.com/submit",
+    "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 260,
+    "name": "FinancesOnline",
+    "description": "A B2B software and SaaS review directory where vendors list products to gain comparison visibility and user reviews.",
+    "domain_rating": 86,
+    "submission_link": "https://financesonline.com/add-product/",
+    "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 261,
+    "name": "GoodFirms",
+    "description": "A B2B software and IT services review directory where SaaS vendors submit products for verified profiles and listings.",
+    "domain_rating": 87,
+    "submission_link": "https://www.goodfirms.co/get-listed",
+    "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 262,
+    "name": "SoftwareSuggest",
+    "description": "A business software discovery and review directory where SaaS providers list products for free to reach B2B buyers.",
+    "domain_rating": 78,
+    "submission_link": "https://www.softwaresuggest.com/vendors",
+    "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 263,
+    "name": "G2",
+    "description": "A B2B software marketplace and review platform where SaaS companies submit products for verified user reviews and discovery.",
+    "domain_rating": 91,
+    "submission_link": "https://www.g2.com/products/new",
+    "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 264,
+    "name": "SaaSworthy",
+    "description": "A SaaS review and software comparison platform offering a free standard vendor listing tier for qualifying products.",
+    "domain_rating": 76,
+    "submission_link": "https://www.saasworthy.com/",
+    "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 265,
+    "name": "MagicBox.tools",
+    "description": "A categorized AI tools directory cataloging productivity, business, and creative software with free tool submissions.",
+    "domain_rating": 65,
+    "submission_link": "https://magicbox.tools/submit",
+    "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 266,
+    "name": "ShipX",
+    "description": "A weekly launchpad and directory where indie makers and SaaS founders submit products for community rankings.",
+    "domain_rating": 39,
+    "submission_link": "https://shipx.live/launch",
+    "dr_last_updated": "2026-12-17"
   }
 ]
