@@ -1980,5 +1980,13 @@
     "description": "An X community hub for developers, founders, and tech enthusiasts to connect and share startups.",
     "domain_rating": null,
     "submission_link": "https://x.com/i/communities/1824090181827457380"
+  },
+  {
+    "id": 252,
+    "name": "Peak Startups",
+    "description": "A startup launchpad and directory where makers submit products and users upvote launches on a weekly leaderboard.",
+    "domain_rating": 0,
+    "submission_link": "https://peakstartups.com/launch",
+    "dr_last_updated": "2026-12-16"
   }
 ]

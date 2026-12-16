@@ -282,6 +282,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 249 | **r/IndieBiz** | A Reddit community for independent business owners and solo founders promoting small products and services. | - | [Submit Here](https://www.reddit.com/r/indiebiz/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 250 | **r/buildinpublic** | A Reddit community for indie founders sharing progress updates, metrics, and product launches. | - | [Submit Here](https://www.reddit.com/r/buildinpublic/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 251 | **x/Tech Founders** | An X community hub for developers, founders, and tech enthusiasts to connect and share startups. | - | [Submit Here](https://x.com/i/communities/1824090181827457380?utm_source=launchdb.vercel.app&via=launchdb) |
+| 252 | **Peak Startups** | A startup launchpad and directory where makers submit products and users upvote launches on a weekly leaderboard. | 0 | [Submit Here](https://peakstartups.com/launch?utm_source=launchdb.vercel.app&via=launchdb) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
