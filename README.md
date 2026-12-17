@@ -297,6 +297,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 264 | **SaaSworthy** | A SaaS review and software comparison platform offering a free standard vendor listing tier for qualifying products. | 76 | [Submit Here](https://www.saasworthy.com/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 265 | **MagicBox.tools** | A categorized AI tools directory cataloging productivity, business, and creative software with free tool submissions. | 65 | [Submit Here](https://magicbox.tools/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 266 | **ShipX** | A weekly launchpad and directory where indie makers and SaaS founders submit products for community rankings. | 39 | [Submit Here](https://shipx.live/launch?utm_source=launchdb.vercel.app&via=launchdb) |
+| - | **FinderLaunch** | A community launch platform where makers list startups and SaaS products for upvotes, feedback, and a dofollow backlink. | - | [Submit Here](https://finderlaunch.com/dashboard/products/new) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
