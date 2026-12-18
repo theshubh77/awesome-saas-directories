@@ -2108,5 +2108,13 @@
     "domain_rating": 4,
     "submission_link": "https://showinpublic.com/launches",
     "dr_last_updated": "2026-12-18"
+  },
+  {
+    "id": 268,
+    "name": "Launch Indie Apps",
+    "description": "A human-reviewed launchpad and directory for indie iOS apps offering free listings and scheduled launch days.",
+    "domain_rating": 25,
+    "submission_link": "https://launchindieapps.com/submit",
+    "dr_last_updated": "2026-12-18"
   }
 ]

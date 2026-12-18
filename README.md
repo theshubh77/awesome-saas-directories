@@ -298,6 +298,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 265 | **MagicBox.tools** | A categorized AI tools directory cataloging productivity, business, and creative software with free tool submissions. | 65 | [Submit Here](https://magicbox.tools/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 266 | **ShipX** | A weekly launchpad and directory where indie makers and SaaS founders submit products for community rankings. | 39 | [Submit Here](https://shipx.live/launch?utm_source=launchdb.vercel.app&via=launchdb) |
 | 267 | **ShowInPublic** | A monthly product launchpad and directory where indie makers launch products for free and earn community upvotes. | 4 | [Submit Here](https://showinpublic.com/launches?utm_source=launchdb.vercel.app&via=launchdb) |
+| 268 | **Launch Indie Apps** | A human-reviewed launchpad and directory for indie iOS apps offering free listings and scheduled launch days. | 25 | [Submit Here](https://launchindieapps.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
