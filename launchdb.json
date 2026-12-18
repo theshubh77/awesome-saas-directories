@@ -2116,5 +2116,13 @@
     "domain_rating": 25,
     "submission_link": "https://launchindieapps.com/submit",
     "dr_last_updated": "2026-12-18"
+  },
+  {
+    "id": 269,
+    "name": "Orynth",
+    "description": "A launchpad and discovery directory where builders list early-stage products and connect with communities.",
+    "domain_rating": 73,
+    "submission_link": "https://www.orynth.dev/projects/submit",
+    "dr_last_updated": "2026-12-18"
   }
 ]
