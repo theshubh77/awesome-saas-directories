@@ -297,6 +297,12 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 264 | **SaaSworthy** | A SaaS review and software comparison platform offering a free standard vendor listing tier for qualifying products. | 76 | [Submit Here](https://www.saasworthy.com/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 265 | **MagicBox.tools** | A categorized AI tools directory cataloging productivity, business, and creative software with free tool submissions. | 65 | [Submit Here](https://magicbox.tools/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 266 | **ShipX** | A weekly launchpad and directory where indie makers and SaaS founders submit products for community rankings. | 39 | [Submit Here](https://shipx.live/launch?utm_source=launchdb.vercel.app&via=launchdb) |
+| - | **TheAgentSkillsDir** | A directory of skills for AI agents, such as Claude Code skills and skill collections, organized by the job each skill does. | - | [Submit Here](https://theagentskillsdir.com/submit/) |
+| - | **TheExtensionsDir** | A directory of browser extensions for Chrome, Firefox, Safari and Edge, organized by what they do. | - | [Submit Here](https://theextensionsdir.com/submit/) |
+| - | **TheMacAppsDir** | A directory of native Mac apps organized by function, from menu bar tools to developer utilities. | - | [Submit Here](https://themacappsdir.com/submit/) |
+| - | **TheMCPDir** | A directory of MCP servers, clients, and gateways organized by the system each one connects an agent to. | - | [Submit Here](https://themcpdir.com/submit/) |
+| - | **TheMobileAppsDir** | A directory of iPhone and Android apps organized by what they are for. | - | [Submit Here](https://themobileappsdir.com/submit/) |
+| - | **TheOpenSourceDir** | A directory of open-source projects organized by use, including self-hosted alternatives, frameworks, and libraries. | - | [Submit Here](https://theopensourcedir.com/submit/) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
