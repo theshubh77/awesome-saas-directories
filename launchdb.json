@@ -2100,5 +2100,13 @@
     "domain_rating": 39,
     "submission_link": "https://shipx.live/launch",
     "dr_last_updated": "2026-12-17"
+  },
+  {
+    "id": 267,
+    "name": "ShowInPublic",
+    "description": "A monthly product launchpad and directory where indie makers launch products for free and earn community upvotes.",
+    "domain_rating": 4,
+    "submission_link": "https://showinpublic.com/launches",
+    "dr_last_updated": "2026-12-18"
   }
 ]
