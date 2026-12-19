@@ -2140,5 +2140,51 @@
     "domain_rating": 6,
     "submission_link": "https://finderlaunch.com/submit",
     "dr_last_updated": "2026-12-19"
+  },
+  {
+    "id": 272,
+    "name": "Penguin Startup",
+    "description": "A startup directory featuring daily launches and human-reviewed free listings with a backlink badge requirement.",
+    "domain_rating": 30,
+    "submission_link": "https://penguinstartup.com/submit",
+    "dr_last_updated": "2026-12-19"
+  },
+  {
+    "id": 273,
+    "name": "AI Services Index",
+    "description": "A categorized directory of AI tools and services offering human-reviewed free listings with a backlink badge requirement.",
+    "domain_rating": 30,
+    "submission_link": "https://aiservicesindex.com/submit",
+    "dr_last_updated": "2026-12-19"
+  },
+  {
+    "id": 274,
+    "name": "TryMacApps",
+    "description": "A curated directory for developers to submit and showcase macOS applications with free and paid listing options.",
+    "domain_rating": 67,
+    "submission_link": "https://www.trymacapps.com/submit",
+    "dr_last_updated": "2026-12-19"
+  },
+  {
+    "id": 275,
+    "name": "r/indiehackersindia",
+    "description": "A Reddit community for indie hackers, entrepreneurs, and solopreneurs in India to share startups, side projects, and collaborate.",
+    "domain_rating": null,
+    "submission_link": "https://www.reddit.com/r/indiehackersindia/submit/"
+  },
+  {
+    "id": 276,
+    "name": "r/macapps",
+    "description": "A Reddit community for discussing macOS applications, sharing software showcases, and discovering new tools.",
+    "domain_rating": null,
+    "submission_link": "https://www.reddit.com/r/macapps/submit/"
+  },
+  {
+    "id": 277,
+    "name": "Neuro.pizza",
+    "description": "A curated directory of AI and web tools featuring free resources for indie founders.",
+    "domain_rating": 19,
+    "submission_link": "https://neuro.pizza/",
+    "dr_last_updated": "2026-12-19"
   }
 ]

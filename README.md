@@ -302,6 +302,12 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 269 | **Orynth** | A launchpad and discovery directory where builders list early-stage products and connect with communities. | 73 | [Submit Here](https://www.orynth.dev/projects/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 270 | **Mac Apps Library** | A curated directory of Mac applications featuring indie picks, software alternatives, and comparisons. | 7 | [Submit Here](https://www.macappslibrary.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 271 | **FinderLaunch** | A community launch platform where makers list startups and SaaS products for upvotes and feedback. | 6 | [Submit Here](https://finderlaunch.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 272 | **Penguin Startup** | A startup directory featuring daily launches and human-reviewed free listings with a backlink badge requirement. | 30 | [Submit Here](https://penguinstartup.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 273 | **AI Services Index** | A categorized directory of AI tools and services offering human-reviewed free listings with a backlink badge requirement. | 30 | [Submit Here](https://aiservicesindex.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 274 | **TryMacApps** | A curated directory for developers to submit and showcase macOS applications with free and paid listing options. | 67 | [Submit Here](https://www.trymacapps.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 275 | **r/indiehackersindia** | A Reddit community for indie hackers, entrepreneurs, and solopreneurs in India to share startups, side projects, and collaborate. | - | [Submit Here](https://www.reddit.com/r/indiehackersindia/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 276 | **r/macapps** | A Reddit community for discussing macOS applications, sharing software showcases, and discovering new tools. | - | [Submit Here](https://www.reddit.com/r/macapps/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
+| 277 | **Neuro.pizza** | A curated directory of AI and web tools featuring free resources for indie founders. | 19 | [Submit Here](https://neuro.pizza/?utm_source=launchdb.vercel.app&via=launchdb) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
