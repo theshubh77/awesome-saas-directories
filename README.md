@@ -301,6 +301,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 268 | **Launch Indie Apps** | A human-reviewed launchpad and directory for indie iOS apps offering free listings and scheduled launch days. | 25 | [Submit Here](https://launchindieapps.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 269 | **Orynth** | A launchpad and discovery directory where builders list early-stage products and connect with communities. | 73 | [Submit Here](https://www.orynth.dev/projects/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 270 | **Mac Apps Library** | A curated directory of Mac applications featuring indie picks, software alternatives, and comparisons. | 7 | [Submit Here](https://www.macappslibrary.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| 271 | **FinderLaunch** | A community launch platform where makers list startups and SaaS products for upvotes and feedback. | 6 | [Submit Here](https://finderlaunch.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 

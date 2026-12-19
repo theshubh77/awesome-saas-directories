@@ -2132,5 +2132,13 @@
     "domain_rating": 7,
     "submission_link": "https://www.macappslibrary.com/submit",
     "dr_last_updated": "2026-12-19"
+  },
+  {
+    "id": 271,
+    "name": "FinderLaunch",
+    "description": "A community launch platform where makers list startups and SaaS products for upvotes and feedback.",
+    "domain_rating": 6,
+    "submission_link": "https://finderlaunch.com/submit",
+    "dr_last_updated": "2026-12-19"
   }
 ]
