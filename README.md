@@ -300,6 +300,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 267 | **ShowInPublic** | A monthly product launchpad and directory where indie makers launch products for free and earn community upvotes. | 4 | [Submit Here](https://showinpublic.com/launches?utm_source=launchdb.vercel.app&via=launchdb) |
 | 268 | **Launch Indie Apps** | A human-reviewed launchpad and directory for indie iOS apps offering free listings and scheduled launch days. | 25 | [Submit Here](https://launchindieapps.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
 | 269 | **Orynth** | A launchpad and discovery directory where builders list early-stage products and connect with communities. | 73 | [Submit Here](https://www.orynth.dev/projects/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| - | **Hecton** | Monthly product index capped at 100 verified launches, ranked by retained contribution. One-time listing from $10, no subscription. | - | [Submit Here](https://hecton.pro/launch) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
