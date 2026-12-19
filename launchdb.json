@@ -2124,5 +2124,13 @@
     "domain_rating": 73,
     "submission_link": "https://www.orynth.dev/projects/submit",
     "dr_last_updated": "2026-12-18"
+  },
+  {
+    "id": 270,
+    "name": "Mac Apps Library",
+    "description": "A curated directory of Mac applications featuring indie picks, software alternatives, and comparisons.",
+    "domain_rating": 7,
+    "submission_link": "https://www.macappslibrary.com/submit",
+    "dr_last_updated": "2026-12-19"
   }
 ]
