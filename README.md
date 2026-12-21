@@ -309,6 +309,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 276 | **r/macapps** | A Reddit community for discussing macOS applications, sharing software showcases, and discovering new tools. | - | [Submit Here](https://www.reddit.com/r/macapps/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 277 | **Neuro.pizza** | A curated directory of AI and web tools featuring free resources for indie founders. | 19 | [Submit Here](https://neuro.pizza/?utm_source=launchdb.vercel.app&via=launchdb) |
 | - | **Hawk Startup** | A startup directory with paid, human-reviewed listings: each startup gets a permanent page with a dofollow link, live within 24 hours. | - | [Submit Here](https://hawkstartup.com/submit/) |
+| - | **SecTools.dev** | A directory of security tools, open-source and commercial, with free human-reviewed listings and a backlink badge requirement. | - | [Submit Here](https://sectools.dev/submit) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
