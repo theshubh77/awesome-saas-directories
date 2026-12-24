@@ -308,6 +308,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 275 | **r/indiehackersindia** | A Reddit community for indie hackers, entrepreneurs, and solopreneurs in India to share startups, side projects, and collaborate. | - | [Submit Here](https://www.reddit.com/r/indiehackersindia/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 276 | **r/macapps** | A Reddit community for discussing macOS applications, sharing software showcases, and discovering new tools. | - | [Submit Here](https://www.reddit.com/r/macapps/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 277 | **Neuro.pizza** | A curated directory of AI and web tools featuring free resources for indie founders. | 19 | [Submit Here](https://neuro.pizza/?utm_source=launchdb.vercel.app&via=launchdb) |
+| - | **StartupPerks** | A catalog of credits, discounts and free plans for startups, where a product with an offer for founders is listed free. | - | [Submit Here](https://startupperks.co/list-your-program) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
