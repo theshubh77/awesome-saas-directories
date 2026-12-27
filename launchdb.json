@@ -2186,5 +2186,13 @@
     "domain_rating": 19,
     "submission_link": "https://neuro.pizza/",
     "dr_last_updated": "2026-12-19"
+  },
+  {
+    "id": 278,
+    "name": "YStartUps",
+    "description": "A free startup launch platform and directory where founders list SaaS products, AI tools, and indie projects for upvotes and reviews on a weekly board.",
+    "domain_rating": 0,
+    "submission_link": "https://ystartups.com/submit",
+    "dr_last_updated": "2026-12-27"
   }
 ]
