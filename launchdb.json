@@ -2194,5 +2194,13 @@
     "domain_rating": 0,
     "submission_link": "https://ystartups.com/submit",
     "dr_last_updated": "2026-12-27"
+  },
+  {
+    "id": 279,
+    "name": "RankInPublic",
+    "description": "Curated SaaS and web product directory and weekly tournament launchpad with a public keyless Agent Submission API (/api/agent/submit, /llms.txt).",
+    "domain_rating": 55,
+    "submission_link": "https://rankinpublic.xyz/agents",
+    "dr_last_updated": "2026-12-27"
   }
 ]
