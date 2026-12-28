@@ -1762,39 +1762,39 @@
     "description": "A SaaS directory that grades each listed tool on a published checklist read from its own website.",
     "domain_rating": 0,
     "submission_link": "https://saasgraded.com/submit",
-    "dr_last_updated": "2026-11-28"
+    "dr_last_updated": "2026-12-28"
   },
   {
     "id": 224,
     "name": "NowFound",
     "description": "A searchable directory of product launches where makers and AI agents can add a product free, with no account.",
-    "domain_rating": 20,
+    "domain_rating": 29,
     "submission_link": "https://nowfound.app/add",
-    "dr_last_updated": "2026-11-28"
+    "dr_last_updated": "2026-12-28"
   },
   {
     "id": 225,
     "name": "TheToolsVerse",
     "description": "An AI tools directory where pricing and free-plan limits are checked on each vendor's own page and dated.",
-    "domain_rating": 40,
+    "domain_rating": 43,
     "submission_link": "https://thetoolsverse.com/submit-tool",
-    "dr_last_updated": "2026-11-28"
+    "dr_last_updated": "2026-12-28"
   },
   {
     "id": 226,
     "name": "Launchtory",
     "description": "An AI-focused launch directory and startup showcase for indie makers and startup teams.",
-    "domain_rating": 66,
+    "domain_rating": 71,
     "submission_link": "https://launchtory.com/projects/new",
-    "dr_last_updated": "2026-11-28"
+    "dr_last_updated": "2026-12-28"
   },
   {
     "id": 227,
     "name": "Makerora",
     "description": "A community-driven launchpad for indie SaaS founders to submit products, build in public, and get discovered by early adopters.",
-    "domain_rating": 23,
+    "domain_rating": 27,
     "submission_link": "https://themakerora.com/submit",
-    "dr_last_updated": "2026-11-28"
+    "dr_last_updated": "2026-12-28"
   },
   {
     "id": 228,
