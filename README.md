@@ -309,6 +309,7 @@ While this markdown list is a great reference, browsing a table on GitHub and su
 | 276 | **r/macapps** | A Reddit community for discussing macOS applications, sharing software showcases, and discovering new tools. | - | [Submit Here](https://www.reddit.com/r/macapps/submit/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 277 | **Neuro.pizza** | A curated directory of AI and web tools featuring free resources for indie founders. | 19 | [Submit Here](https://neuro.pizza/?utm_source=launchdb.vercel.app&via=launchdb) |
 | 278 | **YStartUps** | A free startup launch platform and directory where founders list SaaS products, AI tools, and indie projects for upvotes and reviews on a weekly board. | 0 | [Submit Here](https://ystartups.com/submit?utm_source=launchdb.vercel.app&via=launchdb) |
+| - | **Damn Fine Apps** | A directory where developers can suggest Mac and iPhone apps for editorial review. | - | [Submit Here](https://damnfineapps.com/submit) |
 
 *Domain Rating data is provided by [Domain Rating by Ahrefs](https://ahrefs.com/).*
 
